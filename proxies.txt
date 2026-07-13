@@ -1,0 +1,10 @@
+# Buraya kendi proxy adreslerinizi ekleyebilirsiniz.
+# Satır başlarına '#' koyarak yorum satırı yapabilirsiniz.
+# 
+# Desteklenen formatlar:
+# 1. IP:PORT (örn: 123.45.67.89:8080)
+# 2. IP:PORT:USER:PASS (örn: 123.45.67.89:8080:username:password)
+# 3. USER:PASS@IP:PORT (örn: username:password@123.45.67.89:8080)
+# 4. PROTOCOL://IP:PORT (örn: socks5://123.45.67.89:1080)
+# 
+# Not: Boş satırlar ve '#' ile başlayan satırlar program tarafından yoksayılır.

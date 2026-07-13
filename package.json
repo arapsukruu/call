@@ -1,0 +1,12 @@
+{
+  "name": "playwright-proxy-bot",
+  "version": "1.0.0",
+  "description": "Robust proxy-managed Playwright viewer bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
